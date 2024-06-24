@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "png",
+			"path": "../png"
+		},
+		{
+			"name": "interface",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

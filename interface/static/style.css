@@ -1,0 +1,221 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F9FAF9; /* White */
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Menu */
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #55688E; /* Dark Blue */
+    text-align: center;
+}
+
+ul li {
+    float: left;
+    text-align: center;
+}
+
+ul li img {
+    height: 50px;
+    width: auto;
+    padding: 5px 15px;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    position: inherit;
+}
+
+ul li a:hover {
+    background-color: #8B96BC; /* Grayish Blue */
+}
+
+/* Form Styles */
+form {
+    background: #F9FAF9; /* White */
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 5px;
+    max-width: 900px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: center;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form select, 
+form input[type="number"], 
+form input[type="radio"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+form .full-width {
+    grid-column: span 2;
+}
+
+form button {
+    background-color: #74B4F4; /* Light Blue */
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    grid-column: span 2;
+    border-radius: 10px;
+}
+
+form button:hover {
+    background-color: #8B96BC; /* Grayish Blue */
+}
+
+form .inline-labels {
+    display: flex;
+    align-items: center;
+}
+
+form .inline-labels input[type="radio"] {
+    margin-left: 10px;
+    margin-right: 5px;
+    width: auto;
+}
+
+/* Ensure label and input for Origine and City are on the same line */
+form .inline-group {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+form .inline-group label {
+    width: 50%;
+    margin-right: 10px;
+}
+
+form .inline-group select {
+    width: 50%;
+}
+
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+.car-listing {
+    border: 5px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: center;
+    background: #F9FAF9; /* White */
+}
+
+.car-listing p + h1 {
+    font-family: Arial, sans-serif;
+    font-size: medium;
+    color: #111;
+    font: bold;
+}
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F9FAF9; /* White */
+    margin: 0;
+    padding: 0;
+}
+
+/* Car Listing Styles */
+.car {
+    background: #74B4F4; /* Beige */
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 600px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.car .logo {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 400px;
+    height: auto;
+}
+
+.car h2 {
+    color: #55688E; /* Dark Blue */
+    font-size: 24px;
+}
+
+.car p {
+    color: #333;
+    font-size: 18px;
+    text-align: center;
+}
+
+.car a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #55688E; /* Light Blue */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    align-items: center;
+    left: auto;
+    margin: auto;
+    text-align: center;
+}
+
+.car a:hover {
+    background-color: #8B96BC; /* Grayish Blue */
+}
+.car-listing {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.car {
+    flex: 1;
+}
+
+.logo {
+    max-width: 100px; 
+    justify-self: start;
+}
+
+
+.predectedprice {
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Models</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <ul>
+        <li><img src="{{ url_for('static', filename='img/autocote-high-resolution-logo-black-transparent.png') }}" alt="AutoCote"></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">About Us</a></li>
+    </ul>
+
+    <div>
+        <form method="post">
+            <label for="marque">Marque:</label>
+            <select name="marque" id="marque" class="full-width" onchange="this.form.submit()">
+                <option value="">--Select a marque--</option>
+                {% for marque in marques %}
+                <option value="{{ marque }}" {% if marque == selected_marque %}selected{% endif %}>{{ marque }}</option>
+                {% endfor %}
+            </select>
+
+            <label for="model">Model:</label>
+            <select name="model" id="model" class="full-width">
+                <option value="">--Select a model--</option>
+                {% for model in models %}
+                <option value="{{ model }}" {% if model == selected_model %}selected{% endif %}>{{ model }}</option>
+                {% endfor %}
+            </select>
+
+            <label for="kilometrage">Kilometrage:</label>
+            <input type="number" name="kilometrage" id="kilometrage" min="0" max="500000" value="{{ kilometrage if kilometrage else '' }}">
+
+            <label for="annemodel">Anne-model:</label>
+            <input type="number" name="annemodel" id="annemodel" min="1980" max="2024" value="{{ annemodel if annemodel else '' }}">
+
+            <label for="cv">CV:</label>
+            <input type="number" name="cv" id="cv" min="0" max="41" value="{{ cv if cv else '' }}">
+
+            <label for="carburant">Carburant:</label>
+            <select name="carburant" id="carburant" class="full-width">
+                <option value="0" {% if carburant == '0' %}selected{% endif %}>Diesel</option>
+                <option value="1" {% if carburant == '1' %}selected{% endif %}>Essence</option>
+                <option value="2" {% if carburant == '2' %}selected{% endif %}>Hybride</option>
+                <option value="3" {% if carburant == '3' %}selected{% endif %}>Electrique</option>
+            </select>
+
+            <label for="boitevitesse">Boite Vitesse:</label>
+            <select name="boitevitesse" id="boitevitesse" class="full-width">
+                <option value="0" {% if boitevitesse == '0' %}selected{% endif %}>Automatique</option>
+                <option value="1" {% if boitevitesse == '1' %}selected{% endif %}>Manuelle</option>
+            </select>
+
+            <div class="inline-labels full-width">
+                <label for="premier_main_yes">Premier Main (Yes):</label>
+                <input type="radio" id="premier_main_yes" name="premier_main"  value="1" {% if premier_main == '1' %}checked{% endif %}>
+                <label for="premier_main_no">Premier Main (No):</label>
+                <input type="radio" id="premier_main_no" name="premier_main" value="0" {% if premier_main == '0' %}checked{% endif %}>
+            </div>
+
+            <div class="inline-group">
+                <label for="origine">Origine:</label>
+                <select name="origine" id="origine">
+                    <option value="0" {% if origine == '0' %}selected{% endif %}>Dédouanée</option>
+                    <option value="1" {% if origine == '1' %}selected{% endif %}>WW au Maroc</option>
+                    <option value="2" {% if origine == '2' %}selected{% endif %}>Importée neuve</option>
+                    <option value="3" {% if origine == '3' %}selected{% endif %}>Pas encore dédouanée</option>
+                </select>
+            </div>
+
+            <div class="inline-group">
+                <label for="city">City:</label>
+                <select name="city" id="city">
+                    <option value="">--Select a city--</option>
+                    {% for cit in cities %}
+                    <option value="{{ cit }}" {% if cit == selected_city %}selected{% endif %}>{{ cit }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <div class="car-listing">
+        <div class="car">
+            <img src="{{ url_for('static', filename='img/autocote-high-resolution-logo-black-transparent.png') }}" alt="Logo" class="logo">
+            <h2><strong>Voiture</strong> : {{selected_marque}} {{selected_model}}</h2>
+            <p class="predectedprice"><strong>Prix</strong>: {{predectedprice}} <b>DH</b></p>
+            
+            
+        </div>
+        
+        
+    </div>
+
+</body>
+</html>

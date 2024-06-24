@@ -1,0 +1,42 @@
+marque,models
+Alfa Romeo,"['Giulietta', '147', 'Stelvio', 'Mito', 'GIULIA']"
+Audi,"['A4', 'A3', 'A6', 'Q3', 'a5_sportback', 'Q5', 'Q2', 'Q8', 'A5', 'a3_sportback', 'A7', 'sq5', 'RS3', 'q5_sportback', 'RSQ3', 'q3_sportback', 'Q7', 'etron_s_line', 'RS6', 'S6', 'A1', 'S3']"
+BMW,"['Serie 3', 'X4', 'Serie 5', 'Serie 4', 'X1', 'Serie 1', 'serie_3_gt', 'Serie 4 gran coupé', 'X3', 'X5', 'Serie 7', 'X6', 'Serie 2 coupé', 'serie_2_gran_coupe', 'Serie 4 coupé', 'Serie 2', 'Serie 5 M2', 'Serie 8']"
+Chery,['Tiggo']
+Chevrolet,"['Aveo', 'Spark', 'Cruze', 'Captiva', 'Alero']"
+Citroen,"['C3 Aircross', 'C4', 'XSARA', 'C4 CACTUS', 'C3', 'DS 5', 'C6', 'Berlingo', 'C3 Cactus', 'Xsara Picasso', 'C Elysée', 'C ELYSEE', 'C1', 'C5', 'Nemo', 'C5 Aircross', 'c4x', 'SAXO', 'C4 Picasso', 'EVASION', 'C15', 'Jumpy']"
+Cupra,['Formentor']
+DFSK,"['Glory 580', 'gloryix5']"
+DS,"['DS 5', 'DS 3', 'DS 7 Crossback']"
+Dacia,"['Dokker', 'Duster', 'Logan', 'Sandero', 'sandero_stepway', 'Dokker Van', 'sandero_streetway', 'Lodgy']"
+Daihatsu,['Sirion']
+Dodge,['Avenger']
+Fiat,"['500', 'TIPO', 'Doblo', 'GRANDE PUNTO', '500X', '500C', 'Ducato', 'Punto', 'FREEMONT', 'Uno', 'FIORINO', 'Palio', 'Linea', 'tipo_hatchback', 'doblo_panorama', 'Bravo', 'Panda', 'fullback', 'Siena']"
+Ford,"['Kuga', 'Ka', 'Fiesta', 'Focus', 'C Max', 'tourneo_connect', 'Transit', 'Ranger', 'Fusion', 'Mustang', 'COUGAR', 'Ecosport', 'Mondeo', 'Tourneo', 'mustang_cabriolet']"
+Geely,['GK GL']
+Honda,"['Jazz', 'Civic', 'CR V', 'Accord', 'City', 'Legend', 'HR V', 'BOSS']"
+Hyundai,"['Santa Fe', 'Tucson', 'ix 35', 'i 30', 'Accent', 'i 40', 'Veracruz', 'i 20', 'CRETA', 'i 10', 'H 100', 'kona', 'grand_santa_fe', 'Atos', 'H 1', 'Grand i10', 'Elantra', 'Ioniq Hybrid']"
+Jaguar,"['XE', 'XF', 'S Type', 'F PACE', 'XJ6', 'X Type', 'F Type', 'XJ', 'E PACE']"
+Jeep,"['Grand Cherokee', 'Renegade', 'Wrangler', 'Cherokee', 'Compass']"
+Kia,"['Rio', 'Sportage', 'Seltos', 'Picanto', 'Soul', 'Sorento', 'Carens', 'Cerato', 'Ceed', 'CARNIVAL', 'Proceed', 'Mohave']"
+Land Rover,"['Range Rover Evoque', 'Range Rover Sport', 'Velar', 'range_rover_vogue', 'Range Rover', 'Discovery Sport', 'Discovery', 'Freelander', 'Defender']"
+Lexus,"['LS', 'RX', 'lx', 'nx']"
+Mahindra,['kuv_100']
+Maserati,"['Ghibli', 'Levante']"
+Mazda,"['6', '2', 'CX 5']"
+Mercedes-Benz,"['CLASSE GLC COUPE', 'Classe E', 'Classe C', 'Classe A', 'Classe S', 'Sprinter', 'CLASSE ML', '270', 'Classe GLA', '220', '190', 'Classe CLA', 'Classe GLE', 'Classe SLK', 'classe_e_coupe', '250', 'Classe CLS', 'Classe G', 'CLASSE GLK', 'Classe B', '240', 'classe_c_cabriolet', 'CLASSE CLC', 'classe_e_cabriolet', 'CLASSE C COUPE', 'classe_gle_coupe', '310D', 'Classe GLC', 'Classe GLS', 'classe_s_coupe', '210', '280', '207D', 'CITAN']"
+Mitsubishi,"['lancer', 'L200', 'pajero sport', 'outlander', 'nativa', 'pajero', 'pick up']"
+Nissan,"['Qashqai', 'Micra', 'Pathfinder', 'Juke', 'X Trail', 'Navara', 'ALMERA', 'NOTE', 'Murano', 'pick up']"
+Opel,"['Astra', 'Insignia', 'Grandland X', 'Crossland X', 'Corsa', 'combo_life', 'ADAM', 'insignia_grand_sport', 'Zafira', 'MOKKA', 'Meriva', 'adam_rocks']"
+Peugeot,"['3008', '308', '306', 'Partner', '208', 'Rifter', '206', '307', '205', 'landtrek', '301', '508', '207', '206+', '5008', '2008', 'Expert', 'Boxer', '407', '406', '309', '405', 'Tepee', 'Bipper', '106', '307 CC', '807', '207 SW']"
+Porsche,"['Macan', 'Cayenne', 'Panamera']"
+Renault,"['Clio', 'Megane', 'Kadjar', 'Kangoo', 'R9', 'Megane Sedan', 'Captur', 'Scenic', 'Megane 3', 'megane_4', 'Laguna Coupe', 'Laguna', '19', 'Symbol', 'R4', 'Trafic', 'Fluence', 'Talisman', 'EXPRESS', 'Koleos', 'Espace', 'Master', 'Twingo', 'R19', 'R21', 'Super 5', 'express_van', 'Modus']"
+Seat,"['Leon', 'Ibiza', 'Ateca', 'Arona', 'ALTEA XL', 'Exeo', 'Cordoba']"
+Skoda,"['Fabia', 'Kodiaq', 'Octavia', 'Karoq', 'Superb', 'Scala', 'RAPID']"
+Smart,"['Smart', 'ForTwo']"
+Ssangyong,"['Actyon', 'Kyron', 'Korando']"
+Suzuki,"['Vitara', 'Carry', 'Grand Vitara', 'JIMNY', 'Alto', 'Swift']"
+Toyota,"['Auris', 'Yaris', 'Corolla', 'corolla_prestige', 'C HR', 'Avensis', 'corolla_sport', 'Hilux', 'fortuner', 'CORONA', 'RAV 4', 'corolla_millenium', 'land_cruiser_200', 'Prado', 'corolla_cross', 'land_cruiser_prado', 'CELICA', 'VERSO']"
+Volkswagen,"['Tiguan', 'Touran', 'GOLF 6', 'GOLF 4', 'Caddy', 'Arteon', 'Touareg', 'Jetta', 'GOLF 7', 'Passat', 'EOS', 'Amarok', 'Gol', 'PASSAT CC', 'GOLF 8', 'CRAFTER', 'Polo', 'CC', 'GOLF 5', 'GOLF 2', 'GOLF 3', 't roc', 'Golf', 'COCCINELLE', 'GOLF PLUS', 'Bora', 'UP']"
+Volvo,"['XC60', 'S90', 'XC90', 'XC40', 'S60', 'V40 Cross Country', 'V40', 'C30']"
+mini,"['country man', 'cooper', 'one', 'paceman', 'hatch']"

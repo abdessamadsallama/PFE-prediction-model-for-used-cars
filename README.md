@@ -4,7 +4,7 @@ This project aims to develop a model to predict the price of used cars. The data
 
 ## Table of Contents
 * [Project Structure](#project-structure) 
-* [Installation](#Installation) *
+* [Installation](#Installation) 
 * [Data Collection](#Data-Collection)
 * [Data Cleaning](#Data-Cleaning) 
 * [Feature Selection](#Feature-Selection) 
